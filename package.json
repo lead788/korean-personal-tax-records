@@ -1,6 +1,6 @@
 {
   "name": "korean-personal-tax-records",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "근로소득지급명세서, 금융소득, 신고내역과 신고서 PDF, 소득 통합 조회를 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean personal income statements, financial income and tax filing records.",
   "keywords": [
     "korean",
