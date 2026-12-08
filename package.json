@@ -1,0 +1,53 @@
+{
+  "name": "korean-personal-tax-records",
+  "version": "1.0.0",
+  "description": "근로소득지급명세서, 금융소득, 신고내역과 신고서 PDF, 소득 통합 조회를 본인 승인으로 받아오는 Node.js 라이브러리 | Fetch Korean personal income statements, financial income and tax filing records.",
+  "keywords": [
+    "korean",
+    "korea",
+    "personal-income",
+    "tax-filing",
+    "wage-statement",
+    "근로소득지급명세서",
+    "금융소득",
+    "종합소득세신고",
+    "신고서PDF",
+    "소득자료",
+    "연말정산",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/data_tax_bundle?utm_source=npm&utm_medium=lib&utm_campaign=korean-personal-tax-records",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-personal-tax-records.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-personal-tax-records/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
