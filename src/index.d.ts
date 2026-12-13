@@ -30,7 +30,7 @@ export interface RequestTaxBundleInput {
 	authProvider: string;
 	/** 통신사(authProvider 가 pass 일 때 필수: S, K, L, SA, KA, LA) */
 	telco?: string;
-	/** 사업자 구분. corporate(법인)는 없으면 per onal */
+	/** 사업자 구분. corporate(법인)는 없으면 personal */
 	business_type?: string;
 }
 /** 국세 신고·납부 통합 조회 요청 */
@@ -54,7 +54,7 @@ export interface RequestIncomeBundleInput {
 	authProvider: string;
 	/** 통신사(authProvider 가 pass 일 때 필수: S, K, L, SA, KA, LA) */
 	telco?: string;
-	/** 사업자 구분. corporate(법인)는 없으면 per onal */
+	/** 사업자 구분. corporate(법인)는 없으면 personal */
 	business_type?: string;
 }
 /** 소득 통합 조회 요청 */
@@ -78,7 +78,7 @@ export interface RequestTaxReturnHistoryInput {
 	authProvider: string;
 	/** 통신사(authProvider 가 pass 일 때 필수: S, K, L, SA, KA, LA) */
 	telco?: string;
-	/** 사업자 구분. corporate(법인)는 없으면 per onal */
+	/** 사업자 구분. corporate(법인)는 없으면 personal */
 	business_type?: string;
 }
 /** 국세 신고내역 조회 요청 */
@@ -104,7 +104,7 @@ export interface RequestTaxReturnPdfInput {
 	telco?: string;
 	/** 받을 신고서 선택(최대 10건). 항목: year(연도 4자리)·taxType(세목명). 같은 연도·세목 신고가 여러 건이면 formName(신고서명)·reportDate(신고일)를 함께 주세요. 예: [{"year":"2023","taxType":"부가가치세"}] */
 	docs: string;
-	/** 사업자 구분. corporate(법인)는 없으면 per onal */
+	/** 사업자 구분. corporate(법인)는 없으면 personal */
 	business_type?: string;
 }
 /** 국세 신고서 원본 PDF 조회 요청 */
@@ -132,7 +132,7 @@ export interface RequestWageIncomeStatementInput {
 	year?: string;
 	/** 지급명세서 종류 코드(예: A0051). 없으면 전체 */
 	kind?: string;
-	/** 사업자 구분. corporate(법인)는 없으면 per onal */
+	/** 사업자 구분. corporate(법인)는 없으면 personal */
 	business_type?: string;
 }
 /** 근로소득지급명세서 조회 요청 */
@@ -156,7 +156,7 @@ export interface RequestPersonalIncomeInput {
 	authProvider: string;
 	/** 통신사(authProvider 가 pass 일 때 필수: S, K, L, SA, KA, LA) */
 	telco?: string;
-	/** 사업자 구분. corporate(법인)는 없으면 per onal */
+	/** 사업자 구분. corporate(법인)는 없으면 personal */
 	business_type?: string;
 }
 /** 금융소득(이자·배당) 조회 요청 */
@@ -180,7 +180,7 @@ export interface RequestIncomeDataCheckInput {
 	authProvider: string;
 	/** 통신사(authProvider 가 pass 일 때 필수: S, K, L, SA, KA, LA) */
 	telco?: string;
-	/** 사업자 구분. corporate(법인)는 없으면 per onal */
+	/** 사업자 구분. corporate(법인)는 없으면 personal */
 	business_type?: string;
 }
 /** 소득자료 확인 조회 요청 */
@@ -208,7 +208,7 @@ export interface RequestWithholdingSubmitHistoryInput {
 	year?: string;
 	/** 지급명세서 종류 코드. 없으면 전체 */
 	kind?: string;
-	/** 사업자 구분. corporate(법인)는 없으면 per onal */
+	/** 사업자 구분. corporate(법인)는 없으면 personal */
 	business_type?: string;
 }
 /** 지급명세서 제출내역 조회 요청 */
